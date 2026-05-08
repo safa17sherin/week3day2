@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Calculator</title>
+</head>
+<body>
+    <script>
+        const student = {name:"safa",
+        age:17,
+        country:"india",
+        score:20,
+        major:"coding",
+        year:2024,
+        email:"safa17sherin@gmail.com",
+        contact:9544581375
+    };
+
+    let grade; 
+
+    if (student.score >= 20) {
+        grade = "A";
+    }
+    else if (student.score >= 15) {
+        grade = "B";
+    }
+    else if (student.score >= 10) {
+        grade = "F"
+    }
+
+    console.log("student:" + student.name);
+    console.log("score:" + student.score);
+    console.log("result:" + grade);
+    </script>
+</body>
+</html>
